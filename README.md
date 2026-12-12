@@ -1,5 +1,7 @@
 # Polymer force-field and mixture-composition research notebooks
 
+**[Mongelli Labs problem guide](https://github.com/gmongell/mongelli-labs-wolfram)** · [Molecular interaction potentials](https://github.com/gmongell/mongelli-labs-wolfram/blob/main/guides/potentials.md) · [Mixture composition](https://github.com/gmongell/mongelli-labs-wolfram/blob/main/guides/mixtures.md)
+
 Mathematica research notebooks for molecular-interaction plots, torsional-function comparisons, and converting water/alcohol molecule counts to mass fractions. These support preparation and interpretation of molecular-dynamics studies rather than running trajectories themselves.
 
 ## Functions and engineering applications
